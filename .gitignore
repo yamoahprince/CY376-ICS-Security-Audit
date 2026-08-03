@@ -1,0 +1,15 @@
+# Sensitive Data & Virtual Environments
+*.env
+*.pem
+*.key
+venv/
+__pycache__/
+
+# System & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large Capture Files
+*.vmdk
+*.iso
